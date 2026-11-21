@@ -1,3 +1,14 @@
+2.0.9
+New Features
+- Added the two new unique starships introduced in the Cosmos update.
+- Added Russian and Korean language support.
+- Added an option to set your preferred default Corvette for the Add Corvette button using the gear icon.
+
+Bug Fixes
+- Fixed an issue where new objects introduced in game updates, such as new cockpits, did not appear in custom priority lists. New objects are now added automatically without changing your existing order.
+
+
+
 2.0.8
 New Features
 - The app can now update itself. In the update window, click Download now and restart to automatically install the new version (Windows only).

@@ -1,3 +1,13 @@
+2.1.0
+New Features
+- Import: You can now import any text file, regardless of its JSON structure or the format used by other applications. The app automatically detects and extracts supported objects, ignoring everything else.
+- Library Updates: The Update button now displays all previous updates in a list under each entry, with the newest first.
+- Ship Image Export: Added a new save image icon to the ship window. It generates a ship card featuring the first photo, ship name, builder, utility score, weapon turrets, and all utilities.
+- Corvette File Support: Corvettes can now be imported and exported as .nmscorv files. These files contain both the ship data and its objects in a single file.
+
+
+
+
 2.0.9
 New Features
 - Added the two new unique starships introduced in the Cosmos update.

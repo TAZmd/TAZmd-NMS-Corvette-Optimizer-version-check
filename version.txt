@@ -1,3 +1,18 @@
+2.1.1
+(Hotfix)
+Bug Fixes
+- Paste All: No longer pastes broken text into your corvette.
+- Invalid Object Names: Pasting code with an incorrect object name no longer wipes your corvette. Only the objects are replaced.
+
+New Features
+- Universal Import: Objects can now be detected in any text or file, including web pages, regardless of their order or JSON structure.
+- Error Detection: When pasted code contains errors, the app shows what is wrong and identifies the affected line.
+- Repair: A new Repair button fixes minor errors. You can preview the result before pasting it.
+
+
+
+
+
 2.1.0
 New Features
 - Import: You can now import any text file, regardless of its JSON structure or the format used by other applications. The app automatically detects and extracts supported objects, ignoring everything else.
